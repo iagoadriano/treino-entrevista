@@ -1,4 +1,40 @@
-# Treino de Entrevista em Inglês
+# treino-entrevista — English Job Interview Practice App
+
+**[🇧🇷 Português abaixo](#português)**
+
+Open-source, single-page web app that helps Portuguese speakers practice **English job interviews** with AI. Runs entirely in the browser — no server needed. Uses the user's own Anthropic API key for privacy and cost control.
+
+**Live:** https://iagoadriano.github.io/treino-entrevista/
+
+## Features
+
+- **Interview simulator** — AI interviewer asks questions one by one; user responds (typing or voice); gets a 0–10 score, correction in Portuguese, improved version in simple English, and written pronunciation guide
+- **STAR responses** — builds a bank of 4–6 stories in Situation · Task · Action · Result format from the user's actual profile (never fabricates experience)
+- **Tough questions** — prepares answers for common tricky questions using the "bridge" pattern: acknowledge the gap → connect to closest experience → show you're learning
+- **Prep kit** — 10 likely questions with model answers based on the user's resume
+- **Interpreter** — faithfully translates what the user said into English, without adding anything
+- **Optional Supabase login** — syncs data across devices and stores the API key server-side
+
+## Why it matters
+
+Built to help Brazilian workers with basic English prepare for international job interviews. Designed for accessibility — works on any device with a browser, costs only the API usage (using Claude Haiku, the most affordable model).
+
+## Tech Stack
+
+- Vanilla HTML/CSS/JS — single `index.html`, no build step
+- Anthropic Claude API (Haiku) for AI features
+- Web Speech API for voice input/output
+- Optional: Supabase for auth, sync, and key vault
+
+## License
+
+[MIT](LICENSE)
+
+---
+
+<a id="português"></a>
+
+# 🇧🇷 Treino de Entrevista em Inglês
 
 App de **uma página só**, em português, para quem tem inglês básico praticar entrevista
 de emprego em inglês. Abre no navegador, sem instalar nada. Toda a inteligência roda com
